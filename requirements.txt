@@ -1,0 +1,28 @@
+# 核心依赖
+opencv-python==4.8.1.78
+numpy>=1.24.0
+
+# ONNX Runtime (ARM64版本)
+onnxruntime>=1.15.0
+
+# AI/ML框架
+ultralytics>=8.0.0
+torch>=2.0.0
+torchvision>=0.15.0
+
+# 图像处理
+pillow>=9.0.0
+
+# 通用工具
+requests>=2.25.0
+pyyaml>=6.0
+
+# 数据处理和分析
+scipy>=1.10.0
+matplotlib>=3.5.0
+
+# JSON和配置处理
+jsonschema>=4.0.0
+
+# 日期时间处理
+python-dateutil>=2.8.0 
